@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+reports/run/
+reports/factual_report.md
+server/accounts.*
