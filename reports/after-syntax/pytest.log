@@ -1,0 +1,655 @@
+$ python -m pytest -q --tb=short
+FFF..FFFF......FFFFFFFFFFFFFFFFFFF...FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF  [100%]
+=================================== FAILURES ===================================
+_____________ TestServerClientSystem.test_client_register_success ______________
+tests/ru/hse/client/TestServerClientSystem.py:77: in test_client_register_success
+    account = self.client.register(login, "somePassword")
+src/ru/hse/client/Client.py:31: in register
+    raise oe
+E   ru.hse.OperationException.OperationException: <exception str() failed>
+_______________ TestServerClientSystem.test_client_login_success _______________
+tests/ru/hse/client/TestServerClientSystem.py:89: in test_client_login_success
+    account = self.client.register(login, "somePassword")
+src/ru/hse/client/Client.py:31: in register
+    raise oe
+E   ru.hse.OperationException.OperationException: <exception str() failed>
+_____________ TestServerlessAccountManagerAuth.test_login_success ______________
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:32: in test_login_success
+    account = account_manager.login(correct_login, correct_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessAccountManagerAuth.test_call_login_already_logged_local _____
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:111: in test_call_login_already_logged_local
+    account_manager.login(correct_login, incorrect_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_____________ TestServerlessAccountManagerAuth.test_logout_success _____________
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:142: in test_logout_success
+    account = account_manager.login(correct_login, correct_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+________ TestServerlessAccountManagerAuth.test_logout_not_logged_remote ________
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:166: in test_logout_not_logged_remote
+    account = account_manager.login(correct_login, correct_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+________ TestServerlessAccountManagerAuth.test_logout_not_logged_local _________
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:194: in test_logout_not_logged_local
+    account = account_manager.login(correct_login, correct_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+________ TestServerlessAccountManagerAuth.test_logout_incorrect_session ________
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:329: in test_logout_incorrect_session
+    account = account_manager.login(correct_login, correct_password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____________ TestServerlessAccountModuleData.test_deposit_no_source ____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:20: in test_deposit_no_source
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_____________ TestServerlessAccountModuleData.test_deposit_success _____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:41: in test_deposit_success
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__________ TestServerlessAccountModuleData.test_deposit_exceptions[2] __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:72: in test_deposit_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_________ TestServerlessAccountModuleData.test_deposit_exceptions[11] __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:72: in test_deposit_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__________ TestServerlessAccountModuleData.test_deposit_exceptions[5] __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:72: in test_deposit_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___________ TestServerlessAccountModuleData.test_withdraw_no_source ____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:90: in test_withdraw_no_source
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____________ TestServerlessAccountModuleData.test_withdraw_no_money ____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:112: in test_withdraw_no_money
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____________ TestServerlessAccountModuleData.test_withdraw_success _____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:140: in test_withdraw_success
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_________ TestServerlessAccountModuleData.test_withdraw_exceptions[2] __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:172: in test_withdraw_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_________ TestServerlessAccountModuleData.test_withdraw_exceptions[11] _________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:172: in test_withdraw_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_________ TestServerlessAccountModuleData.test_withdraw_exceptions[5] __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:172: in test_withdraw_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__________ TestServerlessAccountModuleData.test_get_balance_no_source __________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:194: in test_get_balance_no_source
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___________ TestServerlessAccountModuleData.test_get_balance_success ___________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:221: in test_get_balance_success
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+________ TestServerlessAccountModuleData.test_get_balance_exceptions[2] ________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:252: in test_get_balance_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_______ TestServerlessAccountModuleData.test_get_balance_exceptions[11] ________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:252: in test_get_balance_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+________ TestServerlessAccountModuleData.test_get_balance_exceptions[5] ________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:252: in test_get_balance_exceptions
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____________ TestServerlessAccountModuleData.test_account_get_login ____________
+tests/ru/hse/client/TestServerlessAccountModuleData.py:269: in test_account_get_login
+    account = Account(correct_login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationAuth.test_client_login_correct_success _____
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:33: in test_client_login_correct_success
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationAuth.test_client_logout_login_correct_success _
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:79: in test_client_logout_login_correct_success
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__ TestServerlessClientIntegrationAuth.test_client_login_login_already_logged __
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:103: in test_client_login_login_already_logged
+    client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___ TestServerlessClientIntegrationAuth.test_client_logout_not_logged_remote ___
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:127: in test_client_logout_not_logged_remote
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___ TestServerlessClientIntegrationAuth.test_client_logout_not_logged_local ____
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:147: in test_client_logout_not_logged_local
+    a = Account(correct_login)  # white box :(
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationAuth.test_client_logout_logged_success _____
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:174: in test_client_logout_logged_success
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationAuth.test_client_logout_exceptions[11] _____
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:199: in test_client_logout_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_____ TestServerlessClientIntegrationAuth.test_client_logout_exceptions[5] _____
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:199: in test_client_logout_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationAuth.test_client_double_logout_logged_success _
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:226: in test_client_double_logout_logged_success
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_get_balance_correct_success __
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:32: in test_client_get_balance_correct_success
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_get_balance_local_not_logged_exceptions _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:55: in test_client_get_balance_local_not_logged_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__ TestServerlessClientIntegrationData.test_client_get_balance_exceptions[2] ___
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:88: in test_client_get_balance_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__ TestServerlessClientIntegrationData.test_client_get_balance_exceptions[11] __
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:88: in test_client_get_balance_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__ TestServerlessClientIntegrationData.test_client_get_balance_exceptions[5] ___
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:88: in test_client_get_balance_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___ TestServerlessClientIntegrationData.test_client_deposit_correct_success ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:117: in test_client_deposit_correct_success
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_correct_get_balance_test_success _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:140: in test_client_deposit_correct_get_balance_test_success
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_local_not_logged_exception _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:165: in test_client_deposit_local_not_logged_exception
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_not_logged_exception_get_balance _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:198: in test_client_deposit_not_logged_exception_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_client_deposit_exceptions[2] _____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:233: in test_client_deposit_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_client_deposit_exceptions[11] ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:233: in test_client_deposit_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_client_deposit_exceptions[5] _____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:233: in test_client_deposit_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_exceptions_get_balance[2] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:269: in test_client_deposit_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_exceptions_get_balance[11] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:269: in test_client_deposit_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_deposit_exceptions_get_balance[5] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:269: in test_client_deposit_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__________ TestServerlessClientIntegrationData.test_withdraw_no_money __________
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:298: in test_withdraw_no_money
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_________ TestServerlessClientIntegrationData.test_withdraw_successful _________
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:326: in test_withdraw_successful
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+__ TestServerlessClientIntegrationData.test_withdraw_correct_balance_success ___
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:356: in test_withdraw_correct_balance_success
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_withdraw_not_logged_exception ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:382: in test_withdraw_not_logged_exception
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___ TestServerlessClientIntegrationData.test_withdraw_not_logged_get_balance ___
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:414: in test_withdraw_not_logged_get_balance
+    account = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_client_withdraw_exceptions[2] ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:448: in test_client_withdraw_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+___ TestServerlessClientIntegrationData.test_client_withdraw_exceptions[11] ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:448: in test_client_withdraw_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+____ TestServerlessClientIntegrationData.test_client_withdraw_exceptions[5] ____
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:448: in test_client_withdraw_exceptions
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_withdraw_exceptions_get_balance[2] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:487: in test_client_withdraw_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_withdraw_exceptions_get_balance[11] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:487: in test_client_withdraw_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+_ TestServerlessClientIntegrationData.test_client_withdraw_exceptions_get_balance[5] _
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:487: in test_client_withdraw_exceptions_get_balance
+    a = client.login(correct_login, correct_password)
+src/ru/hse/client/Client.py:38: in login
+    account = self.account_manager.login(login, password)
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+src/ru/hse/Account.py:15: in __init__
+    r = random.Random(hash(login))
+E   NameError: name 'random' is not defined. Did you forget to import 'random'
+=========================== short test summary info ============================
+FAILED tests/ru/hse/client/TestServerClientSystem.py::TestServerClientSystem::test_client_register_success
+FAILED tests/ru/hse/client/TestServerClientSystem.py::TestServerClientSystem::test_client_login_success
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_login_success
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_call_login_already_logged_local
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_logout_success
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_logout_not_logged_remote
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_logout_not_logged_local
+FAILED tests/ru/hse/client/TestServerlessAccountManagerAuth.py::TestServerlessAccountManagerAuth::test_logout_incorrect_session
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_deposit_no_source
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_deposit_success
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_deposit_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_deposit_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_deposit_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_no_source
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_no_money
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_success
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_withdraw_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_get_balance_no_source
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_get_balance_success
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_get_balance_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_get_balance_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_get_balance_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessAccountModuleData.py::TestServerlessAccountModuleData::test_account_get_login
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_login_correct_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_login_correct_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_login_login_already_logged
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_not_logged_remote
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_not_logged_local
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_logged_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_logout_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationAuth.py::TestServerlessClientIntegrationAuth::test_client_double_logout_logged_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_get_balance_correct_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_get_balance_local_not_logged_exceptions
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_get_balance_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_get_balance_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_get_balance_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_correct_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_correct_get_balance_test_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_local_not_logged_exception
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_not_logged_exception_get_balance
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions_get_balance[2]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions_get_balance[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_deposit_exceptions_get_balance[5]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_withdraw_no_money
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_withdraw_successful
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_withdraw_correct_balance_success
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_withdraw_not_logged_exception
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_withdraw_not_logged_get_balance
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions[2]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions[5]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions_get_balance[2]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions_get_balance[11]
+FAILED tests/ru/hse/client/TestServerlessClientIntegrationData.py::TestServerlessClientIntegrationData::test_client_withdraw_exceptions_get_balance[5]
+60 failed, 11 passed in 5.64s
+
+exit: 1

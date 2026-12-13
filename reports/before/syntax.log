@@ -1,0 +1,5 @@
+$ python -m compileall -q src tests
+*** Error compiling 'src/ru/hse/client/AccountManager.py'...
+Sorry: IndentationError: unindent does not match any outer indentation level (AccountManager.py, line 117)
+
+exit: 1
