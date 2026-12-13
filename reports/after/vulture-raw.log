@@ -1,0 +1,7 @@
+$ vulture src
+src/ru/hse/client/ApiClient.py:59: unused method 'ping' (60% confidence)
+src/ru/hse/client/Client.py:7: unused class 'Client' (60% confidence)
+src/ru/hse/client/Client.py:16: unused method 'get_account_manager' (60% confidence)
+src/ru/hse/IAuthorizationSource.py:19: unused method 'ping' (60% confidence)
+
+exit: 3
