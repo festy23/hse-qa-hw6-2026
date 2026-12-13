@@ -4,7 +4,7 @@ $ bandit -r src --ignore-nosec
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.13
-Run started:2026-12-13 20:14:31.066857+00:00
+Run started:2026-12-13 20:27:36.444481+00:00
 
 Test results:
 >> Issue: [B403:blacklist] Consider possible security implications associated with dumps module.
@@ -12,7 +12,7 @@ Test results:
    CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
    More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle
    Location: src/ru/hse/OperationResponse.py:10:0
-9	# Only outbound encoding for the existing Python wire format. Never unpickle input.
+9	# The client uses pickle only to encode outgoing data.
 10	from pickle import dumps  # nosec B403
 11	
 

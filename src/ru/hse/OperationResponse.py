@@ -6,7 +6,7 @@ from typing import ClassVar
 
 from javaobj import load
 
-# Only outbound encoding for the existing Python wire format. Never unpickle input.
+# The client uses pickle only to encode outgoing data.
 from pickle import dumps  # nosec B403
 
 

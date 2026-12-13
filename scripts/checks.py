@@ -1,4 +1,4 @@
-"""One ordered set of checks for the local run and GitHub Actions."""
+"""Run the same checks locally and in GitHub Actions."""
 
 import os
 import platform
@@ -72,14 +72,16 @@ def report():
     )
     versions = ", ".join(f"{p} {version(p)}" for p in packages)
     lines = [
-        "# HW6 · Фактический отчёт",
+        "# HW6. Фактический отчёт",
         "",
-        "**Коновалов Иван, БПИ243**",
+        "Коновалов Иван, БПИ243",
         "",
-        f"Версия проекта — `{sha}`  ",
-        f"Время формирования — {datetime.now(timezone.utc):%d.%m.%Y %H:%M UTC}  ",
-        f"Окружение — {platform.system()}, Python {platform.python_version()}, {java}  ",
-        f"Инструменты — {versions}",
+        "| Параметр | Значение |",
+        "|---|---|",
+        f"| Версия проекта | `{sha}` |",
+        f"| Время создания отчёта | {datetime.now(timezone.utc):%d.%m.%Y %H:%M UTC} |",
+        f"| Среда | {platform.system()}, Python {platform.python_version()}, {java} |",
+        f"| Пакеты | {versions} |",
         "",
     ]
     if repo and run_id:
@@ -99,7 +101,7 @@ def report():
             lines.append(f"| {stage} | `{command}` | {code} |")
             if log.exists():
                 details += [
-                    f"## {stage} · {command}",
+                    f"## `{command}`",
                     "",
                     "````text",
                     log.read_text(encoding="utf-8").rstrip() or "(нет вывода)",
@@ -108,15 +110,11 @@ def report():
                 ]
     lines += [
         "",
-        (
-            "**Все проверки пройдены.**"
-            if successful
-            else "**Цепочка не завершена успешно.**"
-        ),
+        ("**Все проверки пройдены.**" if successful else "**Не все проверки прошли.**"),
         "",
-        "Для tests/ Bandit сравнивает результат с разобранными предупреждениями. "
-        "Полный список приведён в reports/bandit-tests-reviewed.json. "
-        "Для src/ сравнение с базовым списком не применяется.",
+        "В `src/` Bandit проверяет все уровни серьёзности. "
+        "Для `tests/` он показывает только новые предупреждения по сравнению "
+        "со списком в `reports/bandit-tests-reviewed.json`.",
         "",
     ]
     REPORT.write_text("\n".join(lines + details), encoding="utf-8")

@@ -1,4 +1,5 @@
-"""Names used by unittest.mock and the autouse pytest fixture."""
+"""Mock reads side_effect on each call. Pytest runs setup_client before each test."""
+
 from unittest.mock import Mock
 
 from TestServerClientSystem import TestServerClientSystem

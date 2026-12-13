@@ -1,4 +1,5 @@
-"""Public client entry points called by external consumers and the tests."""
+"""Tests call these methods outside the directory Vulture scans."""
+
 from ru.hse.client.ApiClient import ApiClient
 from ru.hse.client.Client import Client
 
